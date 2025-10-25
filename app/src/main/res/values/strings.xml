@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">3096_Login</string>
+    <string name="log">Login</string>
+    <string name="logout">Log out</string>
+    <string name="daftar">Daftar</string>
+    <string name="pass">Password</string>
+    <string name="username">Username</string>
+    <string name="jenis">Jenis Kelamin</string>
+    <string name="Register">Register</string>
+    <string name="Kembali">Kembali ke Halaman Login</string>
+
+    <string-array name="nama_kota">
+        <item>Yogyakarta</item>
+        <item>Jakarta</item>
+        <item>Surabaya</item>
+        <item>Bandung</item>
+        <item>Semarang</item>
+        <item>Medan</item>
+        <item>Makassar</item>
+    </string-array>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
